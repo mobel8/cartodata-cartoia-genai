@@ -273,3 +273,15 @@ tests/                      # 184 tests (parsers en dur partout, données locale
 scripts/build_all.ps1       # pipeline complet idempotent
 vision/README.md            # backlog module Vision (v2)
 ```
+
+---
+
+## 🛰️ Plateforme CartoData IDF
+
+Projet portfolio data/IA construit sur **un seul dataset** (le marché de l'emploi Data/IA d'Île-de-France que j'ai scrapé) — **un projet par famille de métier** :
+
+- 🔧 [Data Engineering — Lakehouse ELT](https://github.com/mobel8/cartodata-data-engineering)
+- 📊 [BI — Observatoire « Where do I fit? »](https://github.com/mobel8/cartodata-observatoire-bi)
+- 🤖 [Data Science / ML — SalaryScope](https://github.com/mobel8/cartodata-salaryscope-ml)
+- 🛡️ [Data Product / Gouvernance — DataTrust](https://github.com/mobel8/cartodata-datatrust-gouvernance)
+- 💬 **IA générative / NLP — CartoIA — vous êtes ici**
