@@ -1,0 +1,18 @@
+# Environnement
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Données générées / propriétaires (le scraping brut ne se publie pas)
+data/cartoia.db
+data/index/
+data/raw/
+data/sources_dir.txt
+
+# Caches versionnés CONSERVÉS : data/reference/ et data/golden/ restent dans git
+
+# Divers
+.streamlit/secrets.toml
+_inspect.mjs

@@ -1,0 +1,17 @@
+[project]
+name = "cartoia"
+version = "0.1.0"
+description = "CartoIA — l'observatoire conversationnel du marché Data/IA en Île-de-France"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["network: tests nécessitant un accès réseau (BAN, Ollama)"]

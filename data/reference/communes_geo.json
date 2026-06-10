@@ -1,0 +1,3362 @@
+{
+  "Achères": {
+    "dept": "78",
+    "insee": "78005",
+    "label": "Achères",
+    "lat": 48.970666,
+    "lon": 2.080148,
+    "query": "Achères",
+    "reason": null,
+    "score": 0.9495963636363636
+  },
+  "Alfortville": {
+    "dept": "94",
+    "insee": "94002",
+    "label": "Alfortville",
+    "lat": 48.797176,
+    "lon": 2.421524,
+    "query": "Alfortville",
+    "reason": null,
+    "score": 0.9528527272727272
+  },
+  "Andrésy": {
+    "dept": "78",
+    "insee": "78015",
+    "label": "Andrésy",
+    "lat": 48.976635,
+    "lon": 2.055981,
+    "query": "Andrésy",
+    "reason": null,
+    "score": 0.9474381818181817
+  },
+  "Antony": {
+    "dept": "92",
+    "insee": "92002",
+    "label": "Antony",
+    "lat": 48.751021,
+    "lon": 2.29783,
+    "query": "Antony",
+    "reason": null,
+    "score": 0.9544190909090907
+  },
+  "Arcueil": {
+    "dept": "94",
+    "insee": "94003",
+    "label": "Arcueil",
+    "lat": 48.805178,
+    "lon": 2.333471,
+    "query": "Arcueil",
+    "reason": null,
+    "score": 0.9495881818181818
+  },
+  "Argenteuil": {
+    "dept": "95",
+    "insee": "95018",
+    "label": "Argenteuil",
+    "lat": 48.948465,
+    "lon": 2.248202,
+    "query": "Argenteuil",
+    "reason": null,
+    "score": 0.9566990909090909
+  },
+  "Arpajon": {
+    "dept": "91",
+    "insee": "91021",
+    "label": "Arpajon",
+    "lat": 48.590746,
+    "lon": 2.246279,
+    "query": "Arpajon",
+    "reason": null,
+    "score": 0.9466763636363636
+  },
+  "Asnières-sur-Seine": {
+    "dept": "92",
+    "insee": "92004",
+    "label": "Asnières-sur-Seine",
+    "lat": 48.918167,
+    "lon": 2.292385,
+    "query": "Asnières-sur-Seine",
+    "reason": null,
+    "score": 0.9561445454545455
+  },
+  "Athis-Mons": {
+    "dept": "91",
+    "insee": "91027",
+    "label": "Athis-Mons",
+    "lat": 48.70896,
+    "lon": 2.384591,
+    "query": "Athis-Mons",
+    "reason": null,
+    "score": 0.951861818181818
+  },
+  "Aubervilliers": {
+    "dept": "93",
+    "insee": "93001",
+    "label": "Aubervilliers",
+    "lat": 48.912878,
+    "lon": 2.386167,
+    "query": "Aubervilliers",
+    "reason": null,
+    "score": 0.9558663636363636
+  },
+  "Aulnay-sous-Bois": {
+    "dept": "93",
+    "insee": "93005",
+    "label": "Aulnay-sous-Bois",
+    "lat": 48.940735,
+    "lon": 2.497929,
+    "query": "Aulnay-sous-Bois",
+    "reason": null,
+    "score": 0.9558272727272726
+  },
+  "Avon": {
+    "dept": "77",
+    "insee": "77014",
+    "label": "Avon",
+    "lat": 48.412996,
+    "lon": 2.728925,
+    "query": "Avon",
+    "reason": null,
+    "score": 0.9473781818181818
+  },
+  "Avrainville": {
+    "dept": "91",
+    "insee": "91041",
+    "label": "Avrainville",
+    "lat": 48.56347,
+    "lon": 2.244609,
+    "query": "Avrainville",
+    "reason": null,
+    "score": 0.9357390909090908
+  },
+  "Aéroport Paris-Roissy-Charles-de-Gaulle": {
+    "dept": null,
+    "insee": null,
+    "label": null,
+    "lat": null,
+    "lon": null,
+    "query": "Aéroport Paris-Roissy-Charles-de-Gaulle",
+    "reason": "introuvable",
+    "score": null
+  },
+  "Bagneux": {
+    "dept": "92",
+    "insee": "92007",
+    "label": "Bagneux",
+    "lat": 48.797745,
+    "lon": 2.310117,
+    "query": "Bagneux",
+    "reason": null,
+    "score": 0.9527563636363636
+  },
+  "Bagnolet": {
+    "dept": "93",
+    "insee": "93006",
+    "label": "Bagnolet",
+    "lat": 48.8676,
+    "lon": 2.425015,
+    "query": "Bagnolet",
+    "reason": null,
+    "score": 0.9526018181818182
+  },
+  "Bailly-Romainvilliers": {
+    "dept": "77",
+    "insee": "77018",
+    "label": "Bailly-Romainvilliers",
+    "lat": 48.848981,
+    "lon": 2.815171,
+    "query": "Bailly-Romainvilliers",
+    "reason": null,
+    "score": 0.94433
+  },
+  "Bastille": {
+    "dept": null,
+    "insee": null,
+    "label": "Beuzeville-la-Bastille",
+    "lat": null,
+    "lon": null,
+    "query": "Bastille",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Bazainville": {
+    "dept": "78",
+    "insee": "78048",
+    "label": "Bazainville",
+    "lat": 48.810215,
+    "lon": 1.654931,
+    "query": "Bazainville",
+    "reason": null,
+    "score": 0.9372536363636363
+  },
+  "Beauchamp": {
+    "dept": "95",
+    "insee": "95051",
+    "label": "Beauchamp",
+    "lat": 49.013685,
+    "lon": 2.191493,
+    "query": "Beauchamp",
+    "reason": null,
+    "score": 0.9458945454545453
+  },
+  "Beaumont-sur-Oise": {
+    "dept": "95",
+    "insee": "95052",
+    "label": "Beaumont-sur-Oise",
+    "lat": 49.141727,
+    "lon": 2.291947,
+    "query": "Beaumont-sur-Oise",
+    "reason": null,
+    "score": 0.9460681818181818
+  },
+  "Belloy-en-France": {
+    "dept": "95",
+    "insee": "95056",
+    "label": "Belloy-en-France",
+    "lat": 49.089177,
+    "lon": 2.366864,
+    "query": "Belloy-en-France",
+    "reason": null,
+    "score": 0.9391881818181818
+  },
+  "Bernay-Vilbert": {
+    "dept": "77",
+    "insee": "77031",
+    "label": "Bernay-Vilbert",
+    "lat": 48.673158,
+    "lon": 2.935678,
+    "query": "Bernay-Vilbert",
+    "reason": null,
+    "score": 0.9355327272727272
+  },
+  "Berné": {
+    "dept": "95",
+    "insee": "95058",
+    "label": "Bernes-sur-Oise",
+    "lat": 49.158683,
+    "lon": 2.300957,
+    "query": "Berné",
+    "reason": null,
+    "score": 0.8414355012195526
+  },
+  "Bezons": {
+    "dept": "95",
+    "insee": "95063",
+    "label": "Bezons",
+    "lat": 48.927132,
+    "lon": 2.214879,
+    "query": "Bezons",
+    "reason": null,
+    "score": 0.9518399999999999
+  },
+  "Bièvres": {
+    "dept": "91",
+    "insee": "91064",
+    "label": "Bièvres",
+    "lat": 48.755772,
+    "lon": 2.212585,
+    "query": "Bièvres",
+    "reason": null,
+    "score": 0.9425199999999999
+  },
+  "Bobigny": {
+    "dept": "93",
+    "insee": "93008",
+    "label": "Bobigny",
+    "lat": 48.907365,
+    "lon": 2.443342,
+    "query": "Bobigny",
+    "reason": null,
+    "score": 0.9538681818181818
+  },
+  "Bois-Colombes": {
+    "dept": "92",
+    "insee": "92009",
+    "label": "Bois-Colombes",
+    "lat": 48.915331,
+    "lon": 2.268837,
+    "query": "Bois-Colombes",
+    "reason": null,
+    "score": 0.9507881818181818
+  },
+  "Boissy-Saint-Léger": {
+    "dept": "94",
+    "insee": "94004",
+    "label": "Boissy-Saint-Léger",
+    "lat": 48.751282,
+    "lon": 2.52001,
+    "query": "Boissy-Saint-Léger",
+    "reason": null,
+    "score": 0.948460909090909
+  },
+  "Bondoufle": {
+    "dept": "91",
+    "insee": "91086",
+    "label": "Bondoufle",
+    "lat": 48.612352,
+    "lon": 2.376259,
+    "query": "Bondoufle",
+    "reason": null,
+    "score": 0.9462999999999998
+  },
+  "Bonnelles": {
+    "dept": "78",
+    "insee": "78087",
+    "label": "Bonnelles",
+    "lat": 48.619888,
+    "lon": 2.026398,
+    "query": "Bonnelles",
+    "reason": null,
+    "score": 0.9390136363636363
+  },
+  "Bonneuil-sur-Marne": {
+    "dept": "94",
+    "insee": "94011",
+    "label": "Bonneuil-sur-Marne",
+    "lat": 48.773398,
+    "lon": 2.489643,
+    "query": "Bonneuil-sur-Marne",
+    "reason": null,
+    "score": 0.9487027272727273
+  },
+  "Bordeaux": {
+    "dept": null,
+    "insee": null,
+    "label": "Bordeaux",
+    "lat": null,
+    "lon": null,
+    "query": "Bordeaux",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Bougival": {
+    "dept": "78",
+    "insee": "78092",
+    "label": "Bougival",
+    "lat": 48.864315,
+    "lon": 2.138795,
+    "query": "Bougival",
+    "reason": null,
+    "score": 0.945551818181818
+  },
+  "Boulogne-Billancourt": {
+    "dept": "92",
+    "insee": "92012",
+    "label": "Boulogne-Billancourt",
+    "lat": 48.837799,
+    "lon": 2.243202,
+    "query": "Boulogne-Billancourt",
+    "reason": null,
+    "score": 0.95722
+  },
+  "Boussy-Saint-Antoine": {
+    "dept": "91",
+    "insee": "91097",
+    "label": "Boussy-Saint-Antoine",
+    "lat": 48.689974,
+    "lon": 2.534369,
+    "query": "Boussy-Saint-Antoine",
+    "reason": null,
+    "score": 0.9450045454545453
+  },
+  "Brie-Comte-Robert": {
+    "dept": "77",
+    "insee": "77053",
+    "label": "Brie-Comte-Robert",
+    "lat": 48.68978,
+    "lon": 2.616586,
+    "query": "Brie-Comte-Robert",
+    "reason": null,
+    "score": 0.9488809090909089
+  },
+  "Brières-les-Scellés": {
+    "dept": "91",
+    "insee": "91109",
+    "label": "Brières-les-Scellés",
+    "lat": 48.45805,
+    "lon": 2.142338,
+    "query": "Brières-les-Scellés",
+    "reason": null,
+    "score": 0.9362827272727272
+  },
+  "Bron": {
+    "dept": null,
+    "insee": null,
+    "label": "Bron",
+    "lat": null,
+    "lon": null,
+    "query": "Bron",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Brunoy": {
+    "dept": "91",
+    "insee": "91114",
+    "label": "Brunoy",
+    "lat": 48.695959,
+    "lon": 2.504827,
+    "query": "Brunoy",
+    "reason": null,
+    "score": 0.9502436363636364
+  },
+  "Bruyères-le-Châtel": {
+    "dept": "91",
+    "insee": "91115",
+    "label": "Bruyères-le-Châtel",
+    "lat": 48.588104,
+    "lon": 2.181068,
+    "query": "Bruyères-le-Châtel",
+    "reason": null,
+    "score": 0.9415536363636363
+  },
+  "Bruyères-sur-Oise": {
+    "dept": "95",
+    "insee": "95116",
+    "label": "Bruyères-sur-Oise",
+    "lat": 49.155857,
+    "lon": 2.330543,
+    "query": "Bruyères-sur-Oise",
+    "reason": null,
+    "score": 0.942741818181818
+  },
+  "Bry-sur-Marne": {
+    "dept": "94",
+    "insee": "94015",
+    "label": "Bry-sur-Marne",
+    "lat": 48.83925,
+    "lon": 2.523187,
+    "query": "Bry-sur-Marne",
+    "reason": null,
+    "score": 0.9487599999999999
+  },
+  "Brétigny-sur-Orge": {
+    "dept": "91",
+    "insee": "91103",
+    "label": "Brétigny-sur-Orge",
+    "lat": 48.603562,
+    "lon": 2.296311,
+    "query": "Brétigny-sur-Orge",
+    "reason": null,
+    "score": 0.95042
+  },
+  "Buc": {
+    "dept": "78",
+    "insee": "78117",
+    "label": "Buc",
+    "lat": 48.772808,
+    "lon": 2.118783,
+    "query": "Buc",
+    "reason": null,
+    "score": 0.9435009090909091
+  },
+  "Bussy-Saint-Georges": {
+    "dept": "77",
+    "insee": "77058",
+    "label": "Bussy-Saint-Georges",
+    "lat": 48.839173,
+    "lon": 2.715779,
+    "query": "Bussy-Saint-Georges",
+    "reason": null,
+    "score": 0.9505609090909091
+  },
+  "Bussy-Saint-Martin": {
+    "dept": "77",
+    "insee": "77059",
+    "label": "Bussy-Saint-Martin",
+    "lat": 48.844311,
+    "lon": 2.677384,
+    "query": "Bussy-Saint-Martin",
+    "reason": null,
+    "score": 0.9341336363636363
+  },
+  "Bègles": {
+    "dept": null,
+    "insee": null,
+    "label": "Bègles",
+    "lat": null,
+    "lon": null,
+    "query": "Bègles",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Cachan": {
+    "dept": "94",
+    "insee": "94016",
+    "label": "Cachan",
+    "lat": 48.791346,
+    "lon": 2.331515,
+    "query": "Cachan",
+    "reason": null,
+    "score": 0.951120909090909
+  },
+  "Carrières-sous-Poissy": {
+    "dept": "78",
+    "insee": "78123",
+    "label": "Carrières-sous-Poissy",
+    "lat": 48.947611,
+    "lon": 2.031689,
+    "query": "Carrières-sous-Poissy",
+    "reason": null,
+    "score": 0.9492972727272727
+  },
+  "Carrières-sur-Seine": {
+    "dept": "78",
+    "insee": "78124",
+    "label": "Carrières-sur-Seine",
+    "lat": 48.913974,
+    "lon": 2.181597,
+    "query": "Carrières-sur-Seine",
+    "reason": null,
+    "score": 0.9477427272727271
+  },
+  "Cergy": {
+    "dept": "95",
+    "insee": "95127",
+    "label": "Cergy",
+    "lat": 49.04227,
+    "lon": 2.045547,
+    "query": "Cergy",
+    "reason": null,
+    "score": 0.9548663636363637
+  },
+  "Cergy-Pontoise": {
+    "dept": "95",
+    "insee": "95500",
+    "label": "Pontoise",
+    "lat": 49.047592,
+    "lon": 2.099968,
+    "query": "Cergy-Pontoise",
+    "reason": null,
+    "score": 0.48271398601398596
+  },
+  "Cesson": {
+    "dept": "77",
+    "insee": "77067",
+    "label": "Cesson",
+    "lat": 48.562965,
+    "lon": 2.597355,
+    "query": "Cesson",
+    "reason": null,
+    "score": 0.9464872727272727
+  },
+  "Chambly": {
+    "dept": null,
+    "insee": null,
+    "label": "Chambly",
+    "lat": null,
+    "lon": null,
+    "query": "Chambly",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Chambourcy": {
+    "dept": "78",
+    "insee": "78133",
+    "label": "Chambourcy",
+    "lat": 48.902406,
+    "lon": 2.041587,
+    "query": "Chambourcy",
+    "reason": null,
+    "score": 0.9435254545454546
+  },
+  "Champigny-sur-Marne": {
+    "dept": "94",
+    "insee": "94017",
+    "label": "Champigny-sur-Marne",
+    "lat": 48.817209,
+    "lon": 2.521265,
+    "query": "Champigny-sur-Marne",
+    "reason": null,
+    "score": 0.9553036363636364
+  },
+  "Champs-sur-Marne": {
+    "dept": "77",
+    "insee": "77083",
+    "label": "Champs-sur-Marne",
+    "lat": 48.851394,
+    "lon": 2.593974,
+    "query": "Champs-sur-Marne",
+    "reason": null,
+    "score": 0.9505527272727273
+  },
+  "Charenton-le-Pont": {
+    "dept": "94",
+    "insee": "94018",
+    "label": "Charenton-le-Pont",
+    "lat": 48.823948,
+    "lon": 2.407129,
+    "query": "Charenton-le-Pont",
+    "reason": null,
+    "score": 0.9507754545454544
+  },
+  "Chatou": {
+    "dept": "78",
+    "insee": "78146",
+    "label": "Chatou",
+    "lat": 48.896627,
+    "lon": 2.148267,
+    "query": "Chatou",
+    "reason": null,
+    "score": 0.9510463636363636
+  },
+  "Chaumes-en-Brie": {
+    "dept": "77",
+    "insee": "77107",
+    "label": "Chaumes-en-Brie",
+    "lat": 48.663019,
+    "lon": 2.839153,
+    "query": "Chaumes-en-Brie",
+    "reason": null,
+    "score": 0.9411981818181817
+  },
+  "Chaville": {
+    "dept": "92",
+    "insee": "92022",
+    "label": "Chaville",
+    "lat": 48.809041,
+    "lon": 2.188814,
+    "query": "Chaville",
+    "reason": null,
+    "score": 0.9492463636363635
+  },
+  "Chelles": {
+    "dept": "77",
+    "insee": "77108",
+    "label": "Chelles",
+    "lat": 48.88646,
+    "lon": 2.600366,
+    "query": "Chelles",
+    "reason": null,
+    "score": 0.9536799999999999
+  },
+  "Chennevières-sur-Marne": {
+    "dept": "94",
+    "insee": "94019",
+    "label": "Chennevières-sur-Marne",
+    "lat": 48.794898,
+    "lon": 2.541501,
+    "query": "Chennevières-sur-Marne",
+    "reason": null,
+    "score": 0.948810909090909
+  },
+  "Chessy": {
+    "dept": "77",
+    "insee": "77111",
+    "label": "Chessy",
+    "lat": 48.871441,
+    "lon": 2.764777,
+    "query": "Chessy",
+    "reason": null,
+    "score": 0.9448181818181817
+  },
+  "Chevilly-Larue": {
+    "dept": "94",
+    "insee": "94021",
+    "label": "Chevilly-Larue",
+    "lat": 48.767525,
+    "lon": 2.350879,
+    "query": "Chevilly-Larue",
+    "reason": null,
+    "score": 0.9490736363636363
+  },
+  "Chilly-Mazarin": {
+    "dept": "91",
+    "insee": "91161",
+    "label": "Chilly-Mazarin",
+    "lat": 48.704045,
+    "lon": 2.311186,
+    "query": "Chilly-Mazarin",
+    "reason": null,
+    "score": 0.9492136363636363
+  },
+  "Choisy-le-Roi": {
+    "dept": "94",
+    "insee": "94022",
+    "label": "Choisy-le-Roi",
+    "lat": 48.764115,
+    "lon": 2.412807,
+    "query": "Choisy-le-Roi",
+    "reason": null,
+    "score": 0.9528936363636363
+  },
+  "Châteaufort": {
+    "dept": "78",
+    "insee": "78143",
+    "label": "Châteaufort",
+    "lat": 48.736444,
+    "lon": 2.094286,
+    "query": "Châteaufort",
+    "reason": null,
+    "score": 0.9375381818181818
+  },
+  "Châtenay-Malabry": {
+    "dept": "92",
+    "insee": "92019",
+    "label": "Châtenay-Malabry",
+    "lat": 48.769869,
+    "lon": 2.258651,
+    "query": "Châtenay-Malabry",
+    "reason": null,
+    "score": 0.9517627272727273
+  },
+  "Châtillon": {
+    "dept": "92",
+    "insee": "92020",
+    "label": "Châtillon",
+    "lat": 48.803355,
+    "lon": 2.286345,
+    "query": "Châtillon",
+    "reason": null,
+    "score": 0.9518736363636363
+  },
+  "Clamart": {
+    "dept": "92",
+    "insee": "92023",
+    "label": "Clamart",
+    "lat": 48.796102,
+    "lon": 2.25475,
+    "query": "Clamart",
+    "reason": null,
+    "score": 0.9539981818181817
+  },
+  "Claye-Souilly": {
+    "dept": "77",
+    "insee": "77118",
+    "label": "Claye-Souilly",
+    "lat": 48.943181,
+    "lon": 2.668776,
+    "query": "Claye-Souilly",
+    "reason": null,
+    "score": 0.9472781818181817
+  },
+  "Clichy": {
+    "dept": "92",
+    "insee": "92024",
+    "label": "Clichy",
+    "lat": 48.90348,
+    "lon": 2.305118,
+    "query": "Clichy",
+    "reason": null,
+    "score": 0.9544290909090908
+  },
+  "Clichy-sous-Bois": {
+    "dept": "93",
+    "insee": "93014",
+    "label": "Clichy-sous-Bois",
+    "lat": 48.906453,
+    "lon": 2.539531,
+    "query": "Clichy-sous-Bois",
+    "reason": null,
+    "score": 0.9508572727272727
+  },
+  "Coignières": {
+    "dept": "78",
+    "insee": "78168",
+    "label": "Coignières",
+    "lat": 48.747077,
+    "lon": 1.921342,
+    "query": "Coignières",
+    "reason": null,
+    "score": 0.9421518181818181
+  },
+  "Collégien": {
+    "dept": "77",
+    "insee": "77121",
+    "label": "Collégien",
+    "lat": 48.830337,
+    "lon": 2.6737,
+    "query": "Collégien",
+    "reason": null,
+    "score": 0.941000909090909
+  },
+  "Colombes": {
+    "dept": "92",
+    "insee": "92025",
+    "label": "Colombes",
+    "lat": 48.922535,
+    "lon": 2.247799,
+    "query": "Colombes",
+    "reason": null,
+    "score": 0.9560027272727273
+  },
+  "Compans": {
+    "dept": "77",
+    "insee": "77123",
+    "label": "Compans",
+    "lat": 48.990065,
+    "lon": 2.663461,
+    "query": "Compans",
+    "reason": null,
+    "score": 0.9342309090909091
+  },
+  "Conflans-Sainte-Honorine": {
+    "dept": "78",
+    "insee": "78172",
+    "label": "Conflans-Sainte-Honorine",
+    "lat": 49.000025,
+    "lon": 2.099679,
+    "query": "Conflans-Sainte-Honorine",
+    "reason": null,
+    "score": 0.9519045454545455
+  },
+  "Corbeil": {
+    "dept": "91",
+    "insee": "91174",
+    "label": "Corbeil-Essonnes",
+    "lat": 48.598229,
+    "lon": 2.465045,
+    "query": "Corbeil",
+    "reason": null,
+    "score": 0.8381734061225898
+  },
+  "Corbeil-Essonnes": {
+    "dept": "91",
+    "insee": "91174",
+    "label": "Corbeil-Essonnes",
+    "lat": 48.598229,
+    "lon": 2.465045,
+    "query": "Corbeil-Essonnes",
+    "reason": null,
+    "score": 0.9536672727272727
+  },
+  "Coulommiers": {
+    "dept": "77",
+    "insee": "77131",
+    "label": "Coulommiers",
+    "lat": 48.813927,
+    "lon": 3.091115,
+    "query": "Coulommiers",
+    "reason": null,
+    "score": 0.9482045454545455
+  },
+  "Courbevoie": {
+    "dept": "92",
+    "insee": "92026",
+    "label": "Courbevoie",
+    "lat": 48.897974,
+    "lon": 2.257057,
+    "query": "Courbevoie",
+    "reason": null,
+    "score": 0.9555763636363636
+  },
+  "Courcouronnes": {
+    "dept": "91",
+    "insee": "91228",
+    "label": "Évry-Courcouronnes",
+    "lat": 48.62729,
+    "lon": 2.432749,
+    "query": "Courcouronnes",
+    "reason": null,
+    "score": 0.6818754545454544
+  },
+  "Courtaboeuf": {
+    "dept": null,
+    "insee": null,
+    "label": null,
+    "lat": null,
+    "lon": null,
+    "query": "Courtaboeuf",
+    "reason": "introuvable",
+    "score": null
+  },
+  "Coye-la-Forêt": {
+    "dept": null,
+    "insee": null,
+    "label": "Coye-la-Forêt",
+    "lat": null,
+    "lon": null,
+    "query": "Coye-la-Forêt",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Croissy-Beaubourg": {
+    "dept": "77",
+    "insee": "77146",
+    "label": "Croissy-Beaubourg",
+    "lat": 48.821778,
+    "lon": 2.65357,
+    "query": "Croissy-Beaubourg",
+    "reason": null,
+    "score": 0.9386945454545454
+  },
+  "Croissy-sur-Seine": {
+    "dept": "78",
+    "insee": "78190",
+    "label": "Croissy-sur-Seine",
+    "lat": 48.879936,
+    "lon": 2.136022,
+    "query": "Croissy-sur-Seine",
+    "reason": null,
+    "score": 0.9464018181818181
+  },
+  "Crosne": {
+    "dept": "91",
+    "insee": "91191",
+    "label": "Crosne",
+    "lat": 48.71922,
+    "lon": 2.461842,
+    "query": "Crosne",
+    "reason": null,
+    "score": 0.9457827272727273
+  },
+  "Créteil": {
+    "dept": "94",
+    "insee": "94028",
+    "label": "Créteil",
+    "lat": 48.784506,
+    "lon": 2.452976,
+    "query": "Créteil",
+    "reason": null,
+    "score": 0.9561181818181818
+  },
+  "Dammarie-les-Lys": {
+    "dept": "77",
+    "insee": "77152",
+    "label": "Dammarie-les-Lys",
+    "lat": 48.515139,
+    "lon": 2.62042,
+    "query": "Dammarie-les-Lys",
+    "reason": null,
+    "score": 0.9498581818181818
+  },
+  "Dardilly": {
+    "dept": null,
+    "insee": null,
+    "label": "Dardilly",
+    "lat": null,
+    "lon": null,
+    "query": "Dardilly",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Dourdan": {
+    "dept": "91",
+    "insee": "91200",
+    "label": "Dourdan",
+    "lat": 48.535769,
+    "lon": 2.012239,
+    "query": "Dourdan",
+    "reason": null,
+    "score": 0.9465654545454546
+  },
+  "Drancy": {
+    "dept": "93",
+    "insee": "93029",
+    "label": "Drancy",
+    "lat": 48.924157,
+    "lon": 2.444197,
+    "query": "Drancy",
+    "reason": null,
+    "score": 0.9549599999999999
+  },
+  "Dugny": {
+    "dept": "93",
+    "insee": "93030",
+    "label": "Dugny",
+    "lat": 48.950148,
+    "lon": 2.421869,
+    "query": "Dugny",
+    "reason": null,
+    "score": 0.9466772727272726
+  },
+  "Ermont": {
+    "dept": "95",
+    "insee": "95219",
+    "label": "Ermont",
+    "lat": 48.989064,
+    "lon": 2.257404,
+    "query": "Ermont",
+    "reason": null,
+    "score": 0.9508781818181817
+  },
+  "Ferrières-en-Brie": {
+    "dept": "77",
+    "insee": "77181",
+    "label": "Ferrières-en-Brie",
+    "lat": 48.824694,
+    "lon": 2.707719,
+    "query": "Ferrières-en-Brie",
+    "reason": null,
+    "score": 0.9417227272727272
+  },
+  "Flins-sur-Seine": {
+    "dept": "78",
+    "insee": "78238",
+    "label": "Flins-sur-Seine",
+    "lat": 48.967526,
+    "lon": 1.870212,
+    "query": "Flins-sur-Seine",
+    "reason": null,
+    "score": 0.9395690909090908
+  },
+  "Fontainebleau": {
+    "dept": "77",
+    "insee": "77186",
+    "label": "Fontainebleau",
+    "lat": 48.40781,
+    "lon": 2.70278,
+    "query": "Fontainebleau",
+    "reason": null,
+    "score": 0.9479799999999999
+  },
+  "Fontenay-aux-Roses": {
+    "dept": "92",
+    "insee": "92032",
+    "label": "Fontenay-aux-Roses",
+    "lat": 48.789528,
+    "lon": 2.288257,
+    "query": "Fontenay-aux-Roses",
+    "reason": null,
+    "score": 0.9499554545454544
+  },
+  "Fontenay-sous-Bois": {
+    "dept": "94",
+    "insee": "94033",
+    "label": "Fontenay-sous-Bois",
+    "lat": 48.850022,
+    "lon": 2.473494,
+    "query": "Fontenay-sous-Bois",
+    "reason": null,
+    "score": 0.9536072727272725
+  },
+  "Fosses": {
+    "dept": "95",
+    "insee": "95250",
+    "label": "Fosses",
+    "lat": 49.098813,
+    "lon": 2.505427,
+    "query": "Fosses",
+    "reason": null,
+    "score": 0.9462154545454545
+  },
+  "Franconville": {
+    "dept": "95",
+    "insee": "95252",
+    "label": "Franconville",
+    "lat": 48.98921,
+    "lon": 2.224145,
+    "query": "Franconville",
+    "reason": null,
+    "score": 0.9520018181818181
+  },
+  "Frépillon": {
+    "dept": "95",
+    "insee": "95256",
+    "label": "Frépillon",
+    "lat": 49.051266,
+    "lon": 2.201393,
+    "query": "Frépillon",
+    "reason": null,
+    "score": 0.940950909090909
+  },
+  "Gargenville": {
+    "dept": "78",
+    "insee": "78267",
+    "label": "Gargenville",
+    "lat": 48.98556,
+    "lon": 1.813979,
+    "query": "Gargenville",
+    "reason": null,
+    "score": 0.9448745454545455
+  },
+  "Garges-lès-Gonesse": {
+    "dept": "95",
+    "insee": "95268",
+    "label": "Garges-lès-Gonesse",
+    "lat": 48.969747,
+    "lon": 2.400856,
+    "query": "Garges-lès-Gonesse",
+    "reason": null,
+    "score": 0.9524627272727272
+  },
+  "Gennevilliers": {
+    "dept": "92",
+    "insee": "92036",
+    "label": "Gennevilliers",
+    "lat": 48.93113,
+    "lon": 2.294231,
+    "query": "Gennevilliers",
+    "reason": null,
+    "score": 0.9533663636363635
+  },
+  "Gentilly": {
+    "dept": "94",
+    "insee": "94037",
+    "label": "Gentilly",
+    "lat": 48.812317,
+    "lon": 2.342606,
+    "query": "Gentilly",
+    "reason": null,
+    "score": 0.9491054545454545
+  },
+  "Gif-sur-Yvette": {
+    "dept": "91",
+    "insee": "91272",
+    "label": "Gif-sur-Yvette",
+    "lat": 48.694564,
+    "lon": 2.135009,
+    "query": "Gif-sur-Yvette",
+    "reason": null,
+    "score": 0.9496581818181817
+  },
+  "Gonesse": {
+    "dept": "95",
+    "insee": "95277",
+    "label": "Gonesse",
+    "lat": 48.985195,
+    "lon": 2.457867,
+    "query": "Gonesse",
+    "reason": null,
+    "score": 0.9505954545454545
+  },
+  "Goussainville": {
+    "dept": "95",
+    "insee": "95280",
+    "label": "Goussainville",
+    "lat": 49.02773,
+    "lon": 2.46692,
+    "query": "Goussainville",
+    "reason": null,
+    "score": 0.9511490909090909
+  },
+  "Guyancourt": {
+    "dept": "78",
+    "insee": "78297",
+    "label": "Guyancourt",
+    "lat": 48.772152,
+    "lon": 2.070346,
+    "query": "Guyancourt",
+    "reason": null,
+    "score": 0.9509227272727271
+  },
+  "Hardricourt": {
+    "dept": "78",
+    "insee": "78299",
+    "label": "Hardricourt",
+    "lat": 49.007763,
+    "lon": 1.895779,
+    "query": "Hardricourt",
+    "reason": null,
+    "score": 0.9398427272727272
+  },
+  "Herblay": {
+    "dept": "95",
+    "insee": "95306",
+    "label": "Herblay-sur-Seine",
+    "lat": 49.004061,
+    "lon": 2.152445,
+    "query": "Herblay",
+    "reason": null,
+    "score": 0.8603090909090909
+  },
+  "Hermeray": {
+    "dept": "78",
+    "insee": "78307",
+    "label": "Hermeray",
+    "lat": 48.650689,
+    "lon": 1.689203,
+    "query": "Hermeray",
+    "reason": null,
+    "score": 0.9355409090909091
+  },
+  "Igny": {
+    "dept": "91",
+    "insee": "91312",
+    "label": "Igny",
+    "lat": 48.737585,
+    "lon": 2.227671,
+    "query": "Igny",
+    "reason": null,
+    "score": 0.9463272727272728
+  },
+  "Issy-les-Moulineaux": {
+    "dept": "92",
+    "insee": "92040",
+    "label": "Issy-les-Moulineaux",
+    "lat": 48.823903,
+    "lon": 2.262887,
+    "query": "Issy-les-Moulineaux",
+    "reason": null,
+    "score": 0.9546536363636363
+  },
+  "Ivry-sur-Seine": {
+    "dept": "94",
+    "insee": "94041",
+    "label": "Ivry-sur-Seine",
+    "lat": 48.812752,
+    "lon": 2.386427,
+    "query": "Ivry-sur-Seine",
+    "reason": null,
+    "score": 0.9544754545454545
+  },
+  "Joinville-le-Pont": {
+    "dept": "94",
+    "insee": "94042",
+    "label": "Joinville-le-Pont",
+    "lat": 48.820327,
+    "lon": 2.471927,
+    "query": "Joinville-le-Pont",
+    "reason": null,
+    "score": 0.949231818181818
+  },
+  "Jossigny": {
+    "dept": "77",
+    "insee": "77237",
+    "label": "Jossigny",
+    "lat": 48.840128,
+    "lon": 2.759618,
+    "query": "Jossigny",
+    "reason": null,
+    "score": 0.9335590909090908
+  },
+  "Jouy-en-Josas": {
+    "dept": "78",
+    "insee": "78322",
+    "label": "Jouy-en-Josas",
+    "lat": 48.77099,
+    "lon": 2.167839,
+    "query": "Jouy-en-Josas",
+    "reason": null,
+    "score": 0.9449390909090909
+  },
+  "Juvisy-sur-Orge": {
+    "dept": "91",
+    "insee": "91326",
+    "label": "Juvisy-sur-Orge",
+    "lat": 48.691689,
+    "lon": 2.370786,
+    "query": "Juvisy-sur-Orge",
+    "reason": null,
+    "score": 0.9489499999999998
+  },
+  "L'Haÿ-les-Roses": {
+    "dept": "94",
+    "insee": "94038",
+    "label": "L'Haÿ-les-Roses",
+    "lat": 48.776851,
+    "lon": 2.341995,
+    "query": "L'Haÿ-les-Roses",
+    "reason": null,
+    "score": 0.9511327272727272
+  },
+  "L'Isle-Adam": {
+    "dept": "95",
+    "insee": "95313",
+    "label": "L'Isle-Adam",
+    "lat": 49.110831,
+    "lon": 2.228778,
+    "query": "L'Isle-Adam",
+    "reason": null,
+    "score": 0.9469754545454545
+  },
+  "La Courneuve": {
+    "dept": "93",
+    "insee": "93027",
+    "label": "La Courneuve",
+    "lat": 48.929089,
+    "lon": 2.39742,
+    "query": "La Courneuve",
+    "reason": null,
+    "score": 0.9530136363636363
+  },
+  "La Défense": {
+    "dept": null,
+    "insee": null,
+    "label": null,
+    "lat": null,
+    "lon": null,
+    "query": "La Défense",
+    "reason": "introuvable",
+    "score": null
+  },
+  "La Garenne-Colombes": {
+    "dept": "92",
+    "insee": "92035",
+    "label": "La Garenne-Colombes",
+    "lat": 48.907164,
+    "lon": 2.244406,
+    "query": "La Garenne-Colombes",
+    "reason": null,
+    "score": 0.9509863636363635
+  },
+  "La Haute-Maison": {
+    "dept": "77",
+    "insee": "77225",
+    "label": "La Haute-Maison",
+    "lat": 48.877794,
+    "lon": 3.010956,
+    "query": "La Haute-Maison",
+    "reason": null,
+    "score": 0.9307890909090908
+  },
+  "Lardy": {
+    "dept": "91",
+    "insee": "91330",
+    "label": "Lardy",
+    "lat": 48.526411,
+    "lon": 2.26963,
+    "query": "Lardy",
+    "reason": null,
+    "score": 0.943271818181818
+  },
+  "Le Bourget": {
+    "dept": "93",
+    "insee": "93013",
+    "label": "Le Bourget",
+    "lat": 48.937781,
+    "lon": 2.428852,
+    "query": "Le Bourget",
+    "reason": null,
+    "score": 0.9480781818181817
+  },
+  "Le Bourget-du-Lac": {
+    "dept": null,
+    "insee": null,
+    "label": "Le Bourget-du-Lac",
+    "lat": null,
+    "lon": null,
+    "query": "Le Bourget-du-Lac",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Le Chesnay": {
+    "dept": "78",
+    "insee": "78158",
+    "label": "Le Chesnay-Rocquencourt",
+    "lat": 48.826372,
+    "lon": 2.118964,
+    "query": "Le Chesnay",
+    "reason": null,
+    "score": 0.8601509090909091
+  },
+  "Le Châtelet-en-Brie": {
+    "dept": "77",
+    "insee": "77100",
+    "label": "Le Châtelet-en-Brie",
+    "lat": 48.506193,
+    "lon": 2.803383,
+    "query": "Le Châtelet-en-Brie",
+    "reason": null,
+    "score": 0.9420299999999999
+  },
+  "Le Coudray-Montceaux": {
+    "dept": "91",
+    "insee": "91179",
+    "label": "Le Coudray-Montceaux",
+    "lat": 48.566861,
+    "lon": 2.492305,
+    "query": "Le Coudray-Montceaux",
+    "reason": null,
+    "score": 0.94263
+  },
+  "Le Kremlin-Bicêtre": {
+    "dept": "94",
+    "insee": "94043",
+    "label": "Le Kremlin-Bicêtre",
+    "lat": 48.808178,
+    "lon": 2.355821,
+    "query": "Le Kremlin-Bicêtre",
+    "reason": null,
+    "score": 0.9499627272727271
+  },
+  "Le Pecq": {
+    "dept": "78",
+    "insee": "78481",
+    "label": "Le Pecq",
+    "lat": 48.892587,
+    "lon": 2.102303,
+    "query": "Le Pecq",
+    "reason": null,
+    "score": 0.9481163636363636
+  },
+  "Le Perreux-sur-Marne": {
+    "dept": "94",
+    "insee": "94058",
+    "label": "Le Perreux-sur-Marne",
+    "lat": 48.8435,
+    "lon": 2.504424,
+    "query": "Le Perreux-sur-Marne",
+    "reason": null,
+    "score": 0.9516909090909089
+  },
+  "Le Pin": {
+    "dept": "77",
+    "insee": "77363",
+    "label": "Le Pin",
+    "lat": 48.912614,
+    "lon": 2.626177,
+    "query": "Le Pin",
+    "reason": null,
+    "score": 0.9374381818181818
+  },
+  "Le Plessis-Robinson": {
+    "dept": "92",
+    "insee": "92060",
+    "label": "Le Plessis-Robinson",
+    "lat": 48.781328,
+    "lon": 2.261065,
+    "query": "Le Plessis-Robinson",
+    "reason": null,
+    "score": 0.9507781818181819
+  },
+  "Le Pré-Saint-Gervais": {
+    "dept": "93",
+    "insee": "93061",
+    "label": "Le Pré-Saint-Gervais",
+    "lat": 48.884145,
+    "lon": 2.405377,
+    "query": "Le Pré-Saint-Gervais",
+    "reason": null,
+    "score": 0.9483736363636361
+  },
+  "Le Vésinet": {
+    "dept": "78",
+    "insee": "78650",
+    "label": "Le Vésinet",
+    "lat": 48.894697,
+    "lon": 2.131228,
+    "query": "Le Vésinet",
+    "reason": null,
+    "score": 0.947970909090909
+  },
+  "Les Clayes-sous-Bois": {
+    "dept": "78",
+    "insee": "78165",
+    "label": "Les Clayes-sous-Bois",
+    "lat": 48.816514,
+    "lon": 1.983854,
+    "query": "Les Clayes-sous-Bois",
+    "reason": null,
+    "score": 0.9483227272727273
+  },
+  "Les Lilas": {
+    "dept": "93",
+    "insee": "93045",
+    "label": "Les Lilas",
+    "lat": 48.880537,
+    "lon": 2.420744,
+    "query": "Les Lilas",
+    "reason": null,
+    "score": 0.9499127272727272
+  },
+  "Les Loges-en-Josas": {
+    "dept": "78",
+    "insee": "78343",
+    "label": "Les Loges-en-Josas",
+    "lat": 48.764331,
+    "lon": 2.143207,
+    "query": "Les Loges-en-Josas",
+    "reason": null,
+    "score": 0.9377672727272727
+  },
+  "Les Mureaux": {
+    "dept": "78",
+    "insee": "78440",
+    "label": "Les Mureaux",
+    "lat": 48.985616,
+    "lon": 1.911379,
+    "query": "Les Mureaux",
+    "reason": null,
+    "score": 0.9516090909090908
+  },
+  "Les Pavillons-sous-Bois": {
+    "dept": "93",
+    "insee": "93057",
+    "label": "Les Pavillons-sous-Bois",
+    "lat": 48.906786,
+    "lon": 2.505613,
+    "query": "Les Pavillons-sous-Bois",
+    "reason": null,
+    "score": 0.950271818181818
+  },
+  "Les Ulis": {
+    "dept": "91",
+    "insee": "91692",
+    "label": "Les Ulis",
+    "lat": 48.681532,
+    "lon": 2.185946,
+    "query": "Les Ulis",
+    "reason": null,
+    "score": 0.9502863636363635
+  },
+  "Levallois-Perret": {
+    "dept": "92",
+    "insee": "92044",
+    "label": "Levallois-Perret",
+    "lat": 48.894215,
+    "lon": 2.286846,
+    "query": "Levallois-Perret",
+    "reason": null,
+    "score": 0.9546818181818181
+  },
+  "Lieusaint": {
+    "dept": "77",
+    "insee": "77251",
+    "label": "Lieusaint",
+    "lat": 48.628626,
+    "lon": 2.547935,
+    "query": "Lieusaint",
+    "reason": null,
+    "score": 0.9474981818181818
+  },
+  "Lille": {
+    "dept": null,
+    "insee": null,
+    "label": "Lille",
+    "lat": null,
+    "lon": null,
+    "query": "Lille",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Limay": {
+    "dept": "78",
+    "insee": "78335",
+    "label": "Limay",
+    "lat": 48.993097,
+    "lon": 1.735314,
+    "query": "Limay",
+    "reason": null,
+    "score": 0.9486054545454544
+  },
+  "Limeil-Brévannes": {
+    "dept": "94",
+    "insee": "94044",
+    "label": "Limeil-Brévannes",
+    "lat": 48.747906,
+    "lon": 2.492425,
+    "query": "Limeil-Brévannes",
+    "reason": null,
+    "score": 0.9505454545454546
+  },
+  "Limoges": {
+    "dept": "77",
+    "insee": "77252",
+    "label": "Limoges-Fourches",
+    "lat": 48.624975,
+    "lon": 2.667373,
+    "query": "Limoges",
+    "reason": null,
+    "score": 0.817839867606842
+  },
+  "Limoges-Fourches": {
+    "dept": "77",
+    "insee": "77252",
+    "label": "Limoges-Fourches",
+    "lat": 48.624975,
+    "lon": 2.667373,
+    "query": "Limoges-Fourches",
+    "reason": null,
+    "score": 0.9333818181818182
+  },
+  "Limours": {
+    "dept": "91",
+    "insee": "91338",
+    "label": "Limours",
+    "lat": 48.643725,
+    "lon": 2.083179,
+    "query": "Limours",
+    "reason": null,
+    "score": 0.9440181818181816
+  },
+  "Linas": {
+    "dept": "91",
+    "insee": "91339",
+    "label": "Linas",
+    "lat": 48.62677,
+    "lon": 2.262698,
+    "query": "Linas",
+    "reason": null,
+    "score": 0.9449427272727271
+  },
+  "Lisses": {
+    "dept": "91",
+    "insee": "91340",
+    "label": "Lisses",
+    "lat": 48.598234,
+    "lon": 2.432759,
+    "query": "Lisses",
+    "reason": null,
+    "score": 0.9445790909090909
+  },
+  "Lognes": {
+    "dept": "77",
+    "insee": "77258",
+    "label": "Lognes",
+    "lat": 48.833404,
+    "lon": 2.636075,
+    "query": "Lognes",
+    "reason": null,
+    "score": 0.947829090909091
+  },
+  "London": {
+    "dept": null,
+    "insee": null,
+    "label": null,
+    "lat": null,
+    "lon": null,
+    "query": "London",
+    "reason": "introuvable",
+    "score": null
+  },
+  "Longjumeau": {
+    "dept": "91",
+    "insee": "91345",
+    "label": "Longjumeau",
+    "lat": 48.691415,
+    "lon": 2.3016,
+    "query": "Longjumeau",
+    "reason": null,
+    "score": 0.9495463636363635
+  },
+  "Longpont-sur-Orge": {
+    "dept": "91",
+    "insee": "91347",
+    "label": "Longpont-sur-Orge",
+    "lat": 48.640904,
+    "lon": 2.284028,
+    "query": "Longpont-sur-Orge",
+    "reason": null,
+    "score": 0.9439936363636362
+  },
+  "Louveciennes": {
+    "dept": "78",
+    "insee": "78350",
+    "label": "Louveciennes",
+    "lat": 48.86241,
+    "lon": 2.119015,
+    "query": "Louveciennes",
+    "reason": null,
+    "score": 0.9449445454545454
+  },
+  "Louvres": {
+    "dept": "95",
+    "insee": "95351",
+    "label": "Louvres",
+    "lat": 49.047348,
+    "lon": 2.503928,
+    "query": "Louvres",
+    "reason": null,
+    "score": 0.9469990909090907
+  },
+  "Lyon": {
+    "dept": null,
+    "insee": null,
+    "label": "Lyon",
+    "lat": null,
+    "lon": null,
+    "query": "Lyon",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Magny-le-Hongre": {
+    "dept": "77",
+    "insee": "77268",
+    "label": "Magny-le-Hongre",
+    "lat": 48.869388,
+    "lon": 2.818284,
+    "query": "Magny-le-Hongre",
+    "reason": null,
+    "score": 0.9455154545454545
+  },
+  "Magny-les-Hameaux": {
+    "dept": "78",
+    "insee": "78356",
+    "label": "Magny-les-Hameaux",
+    "lat": 48.733225,
+    "lon": 2.067844,
+    "query": "Magny-les-Hameaux",
+    "reason": null,
+    "score": 0.9456754545454545
+  },
+  "Maisons-Alfort": {
+    "dept": "94",
+    "insee": "94046",
+    "label": "Maisons-Alfort",
+    "lat": 48.801685,
+    "lon": 2.440318,
+    "query": "Maisons-Alfort",
+    "reason": null,
+    "score": 0.9538581818181818
+  },
+  "Maisons-Laffitte": {
+    "dept": "78",
+    "insee": "78358",
+    "label": "Maisons-Laffitte",
+    "lat": 48.951168,
+    "lon": 2.151409,
+    "query": "Maisons-Laffitte",
+    "reason": null,
+    "score": 0.9497672727272728
+  },
+  "Malakoff": {
+    "dept": "92",
+    "insee": "92046",
+    "label": "Malakoff",
+    "lat": 48.81742,
+    "lon": 2.294086,
+    "query": "Malakoff",
+    "reason": null,
+    "score": 0.9510399999999999
+  },
+  "Mantes-la-Jolie": {
+    "dept": "78",
+    "insee": "78361",
+    "label": "Mantes-la-Jolie",
+    "lat": 48.994782,
+    "lon": 1.699745,
+    "query": "Mantes-la-Jolie",
+    "reason": null,
+    "score": 0.9526481818181818
+  },
+  "Marcoussis": {
+    "dept": "91",
+    "insee": "91363",
+    "label": "Marcoussis",
+    "lat": 48.647928,
+    "lon": 2.218524,
+    "query": "Marcoussis",
+    "reason": null,
+    "score": 0.9452881818181817
+  },
+  "Mareuil-lès-Meaux": {
+    "dept": "77",
+    "insee": "77276",
+    "label": "Mareuil-lès-Meaux",
+    "lat": 48.927256,
+    "lon": 2.867883,
+    "query": "Mareuil-lès-Meaux",
+    "reason": null,
+    "score": 0.9409890909090909
+  },
+  "Marly-la-Ville": {
+    "dept": "95",
+    "insee": "95371",
+    "label": "Marly-la-Ville",
+    "lat": 49.080019,
+    "lon": 2.506704,
+    "query": "Marly-la-Ville",
+    "reason": null,
+    "score": 0.9436590909090908
+  },
+  "Marly-le-Roi": {
+    "dept": "78",
+    "insee": "78372",
+    "label": "Marly-le-Roi",
+    "lat": 48.875287,
+    "lon": 2.092406,
+    "query": "Marly-le-Roi",
+    "reason": null,
+    "score": 0.9483090909090908
+  },
+  "Marne-la-Vallée": {
+    "dept": null,
+    "insee": null,
+    "label": "La Vallée",
+    "lat": null,
+    "lon": null,
+    "query": "Marne-la-Vallée",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Marolles-en-Hurepoix": {
+    "dept": "91",
+    "insee": "91376",
+    "label": "Marolles-en-Hurepoix",
+    "lat": 48.562725,
+    "lon": 2.300049,
+    "query": "Marolles-en-Hurepoix",
+    "reason": null,
+    "score": 0.9434163636363635
+  },
+  "Marseille": {
+    "dept": null,
+    "insee": null,
+    "label": "Marseille",
+    "lat": null,
+    "lon": null,
+    "query": "Marseille",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Massy": {
+    "dept": "91",
+    "insee": "91377",
+    "label": "Massy",
+    "lat": 48.728133,
+    "lon": 2.269556,
+    "query": "Massy",
+    "reason": null,
+    "score": 0.9534327272727271
+  },
+  "Maurepas": {
+    "dept": "78",
+    "insee": "78383",
+    "label": "Maurepas",
+    "lat": 48.768058,
+    "lon": 1.92396,
+    "query": "Maurepas",
+    "reason": null,
+    "score": 0.9492545454545455
+  },
+  "Meaux": {
+    "dept": "77",
+    "insee": "77284",
+    "label": "Meaux",
+    "lat": 48.959287,
+    "lon": 2.902726,
+    "query": "Meaux",
+    "reason": null,
+    "score": 0.9538663636363636
+  },
+  "Melun": {
+    "dept": "77",
+    "insee": "77288",
+    "label": "Melun",
+    "lat": 48.541332,
+    "lon": 2.655743,
+    "query": "Melun",
+    "reason": null,
+    "score": 0.9528990909090909
+  },
+  "Mennecy": {
+    "dept": "91",
+    "insee": "91386",
+    "label": "Mennecy",
+    "lat": 48.560075,
+    "lon": 2.435966,
+    "query": "Mennecy",
+    "reason": null,
+    "score": 0.948220909090909
+  },
+  "Meudon": {
+    "dept": "92",
+    "insee": "92048",
+    "label": "Meudon",
+    "lat": 48.803633,
+    "lon": 2.233989,
+    "query": "Meudon",
+    "reason": null,
+    "score": 0.952931818181818
+  },
+  "Mitry-Mory": {
+    "dept": "77",
+    "insee": "77294",
+    "label": "Mitry-Mory",
+    "lat": 48.963211,
+    "lon": 2.604405,
+    "query": "Mitry-Mory",
+    "reason": null,
+    "score": 0.9492163636363635
+  },
+  "Moisselles": {
+    "dept": "95",
+    "insee": "95409",
+    "label": "Moisselles",
+    "lat": 49.046769,
+    "lon": 2.340564,
+    "query": "Moisselles",
+    "reason": null,
+    "score": 0.9365609090909089
+  },
+  "Moissy-Cramayel": {
+    "dept": "77",
+    "insee": "77296",
+    "label": "Moissy-Cramayel",
+    "lat": 48.625716,
+    "lon": 2.591478,
+    "query": "Moissy-Cramayel",
+    "reason": null,
+    "score": 0.9487618181818182
+  },
+  "Montereau-Fault-Yonne": {
+    "dept": "77",
+    "insee": "77305",
+    "label": "Montereau-Fault-Yonne",
+    "lat": 48.389786,
+    "lon": 2.957396,
+    "query": "Montereau-Fault-Yonne",
+    "reason": null,
+    "score": 0.9496045454545453
+  },
+  "Montereau-sur-le-Jard": {
+    "dept": "77",
+    "insee": "77306",
+    "label": "Montereau-sur-le-Jard",
+    "lat": 48.594745,
+    "lon": 2.681613,
+    "query": "Montereau-sur-le-Jard",
+    "reason": null,
+    "score": 0.9323636363636364
+  },
+  "Montesson": {
+    "dept": "78",
+    "insee": "78418",
+    "label": "Montesson",
+    "lat": 48.920302,
+    "lon": 2.133126,
+    "query": "Montesson",
+    "reason": null,
+    "score": 0.9476672727272727
+  },
+  "Montgeron": {
+    "dept": "91",
+    "insee": "91421",
+    "label": "Montgeron",
+    "lat": 48.704816,
+    "lon": 2.455399,
+    "query": "Montgeron",
+    "reason": null,
+    "score": 0.9499463636363634
+  },
+  "Montigny-le-Bretonneux": {
+    "dept": "78",
+    "insee": "78423",
+    "label": "Montigny-le-Bretonneux",
+    "lat": 48.779563,
+    "lon": 2.033014,
+    "query": "Montigny-le-Bretonneux",
+    "reason": null,
+    "score": 0.9513154545454544
+  },
+  "Montlhéry": {
+    "dept": "91",
+    "insee": "91425",
+    "label": "Montlhéry",
+    "lat": 48.639557,
+    "lon": 2.265535,
+    "query": "Montlhéry",
+    "reason": null,
+    "score": 0.9458590909090909
+  },
+  "Montmorency": {
+    "dept": "95",
+    "insee": "95428",
+    "label": "Montmorency",
+    "lat": 48.989397,
+    "lon": 2.321988,
+    "query": "Montmorency",
+    "reason": null,
+    "score": 0.9494972727272726
+  },
+  "Montparnasse": {
+    "dept": null,
+    "insee": null,
+    "label": null,
+    "lat": null,
+    "lon": null,
+    "query": "Montparnasse",
+    "reason": "introuvable",
+    "score": null
+  },
+  "Montreuil": {
+    "dept": "93",
+    "insee": "93048",
+    "label": "Montreuil",
+    "lat": 48.863728,
+    "lon": 2.449364,
+    "query": "Montreuil",
+    "reason": null,
+    "score": 0.956940909090909
+  },
+  "Montrouge": {
+    "dept": "92",
+    "insee": "92049",
+    "label": "Montrouge",
+    "lat": 48.815929,
+    "lon": 2.316207,
+    "query": "Montrouge",
+    "reason": null,
+    "score": 0.952930909090909
+  },
+  "Montévrain": {
+    "dept": "77",
+    "insee": "77307",
+    "label": "Montévrain",
+    "lat": 48.867105,
+    "lon": 2.74974,
+    "query": "Montévrain",
+    "reason": null,
+    "score": 0.9480099999999999
+  },
+  "Moret-sur-Loing": {
+    "dept": "77",
+    "insee": "77316",
+    "label": "Moret-Loing-et-Orvanne",
+    "lat": 48.356613,
+    "lon": 2.821065,
+    "query": "Moret-sur-Loing",
+    "reason": null,
+    "score": 0.3652709090909091
+  },
+  "Moussy-le-Neuf": {
+    "dept": "77",
+    "insee": "77322",
+    "label": "Moussy-le-Neuf",
+    "lat": 49.065318,
+    "lon": 2.602224,
+    "query": "Moussy-le-Neuf",
+    "reason": null,
+    "score": 0.9408618181818181
+  },
+  "Moussy-le-Vieux": {
+    "dept": "77",
+    "insee": "77323",
+    "label": "Moussy-le-Vieux",
+    "lat": 49.047277,
+    "lon": 2.62695,
+    "query": "Moussy-le-Vieux",
+    "reason": null,
+    "score": 0.9372536363636363
+  },
+  "Munich": {
+    "dept": null,
+    "insee": null,
+    "label": null,
+    "lat": null,
+    "lon": null,
+    "query": "Munich",
+    "reason": "introuvable",
+    "score": null
+  },
+  "Mériel": {
+    "dept": "95",
+    "insee": "95392",
+    "label": "Mériel",
+    "lat": 49.077153,
+    "lon": 2.205991,
+    "query": "Mériel",
+    "reason": null,
+    "score": 0.9431190909090909
+  },
+  "Méru": {
+    "dept": null,
+    "insee": null,
+    "label": "Méru",
+    "lat": null,
+    "lon": null,
+    "query": "Méru",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Nanterre": {
+    "dept": "92",
+    "insee": "92050",
+    "label": "Nanterre",
+    "lat": 48.898095,
+    "lon": 2.202314,
+    "query": "Nanterre",
+    "reason": null,
+    "score": 0.9563272727272727
+  },
+  "Nantes": {
+    "dept": null,
+    "insee": null,
+    "label": "Nantes",
+    "lat": null,
+    "lon": null,
+    "query": "Nantes",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Nemours": {
+    "dept": "77",
+    "insee": "77333",
+    "label": "Nemours",
+    "lat": 48.266711,
+    "lon": 2.703049,
+    "query": "Nemours",
+    "reason": null,
+    "score": 0.9471172727272725
+  },
+  "Nesles-la-Vallée": {
+    "dept": "95",
+    "insee": "95446",
+    "label": "Nesles-la-Vallée",
+    "lat": 49.123594,
+    "lon": 2.171889,
+    "query": "Nesles-la-Vallée",
+    "reason": null,
+    "score": 0.9382799999999999
+  },
+  "Neuilly-Plaisance": {
+    "dept": "93",
+    "insee": "93049",
+    "label": "Neuilly-Plaisance",
+    "lat": 48.86467,
+    "lon": 2.509639,
+    "query": "Neuilly-Plaisance",
+    "reason": null,
+    "score": 0.9495345454545454
+  },
+  "Neuilly-sur-Seine": {
+    "dept": "92",
+    "insee": "92051",
+    "label": "Neuilly-sur-Seine",
+    "lat": 48.886191,
+    "lon": 2.265869,
+    "query": "Neuilly-sur-Seine",
+    "reason": null,
+    "score": 0.9540718181818182
+  },
+  "Neuville-sur-Oise": {
+    "dept": "95",
+    "insee": "95450",
+    "label": "Neuville-sur-Oise",
+    "lat": 49.01529,
+    "lon": 2.066174,
+    "query": "Neuville-sur-Oise",
+    "reason": null,
+    "score": 0.9387836363636363
+  },
+  "Nice": {
+    "dept": null,
+    "insee": null,
+    "label": "Nice",
+    "lat": null,
+    "lon": null,
+    "query": "Nice",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Noisiel": {
+    "dept": "77",
+    "insee": "77337",
+    "label": "Noisiel",
+    "lat": 48.847293,
+    "lon": 2.623401,
+    "query": "Noisiel",
+    "reason": null,
+    "score": 0.9481145454545454
+  },
+  "Noisy-le-Grand": {
+    "dept": "93",
+    "insee": "93051",
+    "label": "Noisy-le-Grand",
+    "lat": 48.840106,
+    "lon": 2.551491,
+    "query": "Noisy-le-Grand",
+    "reason": null,
+    "score": 0.9549972727272726
+  },
+  "Noisy-le-Sec": {
+    "dept": "93",
+    "insee": "93053",
+    "label": "Noisy-le-Sec",
+    "lat": 48.891485,
+    "lon": 2.456745,
+    "query": "Noisy-le-Sec",
+    "reason": null,
+    "score": 0.952850909090909
+  },
+  "Nozay": {
+    "dept": "91",
+    "insee": "91458",
+    "label": "Nozay",
+    "lat": 48.658555,
+    "lon": 2.235291,
+    "query": "Nozay",
+    "reason": null,
+    "score": 0.9423063636363636
+  },
+  "Orgeval": {
+    "dept": "78",
+    "insee": "78466",
+    "label": "Orgeval",
+    "lat": 48.926202,
+    "lon": 1.978094,
+    "query": "Orgeval",
+    "reason": null,
+    "score": 0.9445036363636362
+  },
+  "Orly": {
+    "dept": "94",
+    "insee": "94054",
+    "label": "Orly",
+    "lat": 48.742287,
+    "lon": 2.395245,
+    "query": "Orly",
+    "reason": null,
+    "score": 0.9500654545454544
+  },
+  "Ormoy": {
+    "dept": "91",
+    "insee": "91468",
+    "label": "Ormoy",
+    "lat": 48.572469,
+    "lon": 2.459533,
+    "query": "Ormoy",
+    "reason": null,
+    "score": 0.9408227272727272
+  },
+  "Orsay": {
+    "dept": "91",
+    "insee": "91471",
+    "label": "Orsay",
+    "lat": 48.696848,
+    "lon": 2.190471,
+    "query": "Orsay",
+    "reason": null,
+    "score": 0.9482390909090909
+  },
+  "Osny": {
+    "dept": "95",
+    "insee": "95476",
+    "label": "Osny",
+    "lat": 49.062903,
+    "lon": 2.06412,
+    "query": "Osny",
+    "reason": null,
+    "score": 0.9486236363636362
+  },
+  "Palaiseau": {
+    "dept": "91",
+    "insee": "91477",
+    "label": "Palaiseau",
+    "lat": 48.716454,
+    "lon": 2.232499,
+    "query": "Palaiseau",
+    "reason": null,
+    "score": 0.9519672727272727
+  },
+  "Pantin": {
+    "dept": "93",
+    "insee": "93055",
+    "label": "Pantin",
+    "lat": 48.900267,
+    "lon": 2.409457,
+    "query": "Pantin",
+    "reason": null,
+    "score": 0.954250909090909
+  },
+  "Paris": {
+    "dept": "75",
+    "insee": "75056",
+    "label": "Paris",
+    "lat": 48.859,
+    "lon": 2.347,
+    "query": "Paris",
+    "reason": null,
+    "score": 0.9702754545454544
+  },
+  "Paris 10e": {
+    "dept": "75",
+    "insee": "75110",
+    "label": "Paris 10e Arrondissement",
+    "lat": 48.876064,
+    "lon": 2.362272,
+    "query": "Paris 10e",
+    "reason": null,
+    "score": 0.8647199999999999
+  },
+  "Paris 11e": {
+    "dept": "75",
+    "insee": "75111",
+    "label": "Paris 11e Arrondissement",
+    "lat": 48.860162,
+    "lon": 2.381844,
+    "query": "Paris 11e",
+    "reason": null,
+    "score": 0.8669890909090908
+  },
+  "Paris 12e": {
+    "dept": "75",
+    "insee": "75112",
+    "label": "Paris 12e Arrondissement",
+    "lat": 48.833494,
+    "lon": 2.415411,
+    "query": "Paris 12e",
+    "reason": null,
+    "score": 0.8669845454545454
+  },
+  "Paris 13e": {
+    "dept": "75",
+    "insee": "75113",
+    "label": "Paris 13e Arrondissement",
+    "lat": 48.830193,
+    "lon": 2.365001,
+    "query": "Paris 13e",
+    "reason": null,
+    "score": 0.8682236363636363
+  },
+  "Paris 14e": {
+    "dept": "75",
+    "insee": "75114",
+    "label": "Paris 14e Arrondissement",
+    "lat": 48.830108,
+    "lon": 2.323026,
+    "query": "Paris 14e",
+    "reason": null,
+    "score": 0.8669327272727272
+  },
+  "Paris 15e": {
+    "dept": "75",
+    "insee": "75115",
+    "label": "Paris 15e Arrondissement",
+    "lat": 48.84162,
+    "lon": 2.295289,
+    "query": "Paris 15e",
+    "reason": null,
+    "score": 0.8693
+  },
+  "Paris 16e": {
+    "dept": "75",
+    "insee": "75116",
+    "label": "Paris 16e Arrondissement",
+    "lat": 48.856305,
+    "lon": 2.267032,
+    "query": "Paris 16e",
+    "reason": null,
+    "score": 0.8676381818181818
+  },
+  "Paris 17e": {
+    "dept": "75",
+    "insee": "75117",
+    "label": "Paris 17e Arrondissement",
+    "lat": 48.887702,
+    "lon": 2.304844,
+    "query": "Paris 17e",
+    "reason": null,
+    "score": 0.8676336363636363
+  },
+  "Paris 18e": {
+    "dept": "75",
+    "insee": "75118",
+    "label": "Paris 18e Arrondissement",
+    "lat": 48.892045,
+    "lon": 2.348679,
+    "query": "Paris 18e",
+    "reason": null,
+    "score": 0.8682699999999999
+  },
+  "Paris 1er": {
+    "dept": "75",
+    "insee": "75101",
+    "label": "Paris 1er Arrondissement",
+    "lat": 48.862351,
+    "lon": 2.335987,
+    "query": "Paris 1er",
+    "reason": null,
+    "score": 0.8569318181818182
+  },
+  "Paris 20e": {
+    "dept": "75",
+    "insee": "75120",
+    "label": "Paris 20e Arrondissement",
+    "lat": 48.863367,
+    "lon": 2.397152,
+    "query": "Paris 20e",
+    "reason": null,
+    "score": 0.8683190909090908
+  },
+  "Paris 2e": {
+    "dept": "75",
+    "insee": "75102",
+    "label": "Paris 2e Arrondissement",
+    "lat": 48.867669,
+    "lon": 2.341157,
+    "query": "Paris 2e",
+    "reason": null,
+    "score": 0.85817
+  },
+  "Paris 3e": {
+    "dept": "75",
+    "insee": "75103",
+    "label": "Paris 3e Arrondissement",
+    "lat": 48.862489,
+    "lon": 2.359316,
+    "query": "Paris 3e",
+    "reason": null,
+    "score": 0.8603663636363635
+  },
+  "Paris 5e": {
+    "dept": "75",
+    "insee": "75105",
+    "label": "Paris 5e Arrondissement",
+    "lat": 48.845277,
+    "lon": 2.350554,
+    "query": "Paris 5e",
+    "reason": null,
+    "score": 0.8628236363636363
+  },
+  "Paris 6e": {
+    "dept": "75",
+    "insee": "75106",
+    "label": "Paris 6e Arrondissement",
+    "lat": 48.849268,
+    "lon": 2.330883,
+    "query": "Paris 6e",
+    "reason": null,
+    "score": 0.8613990909090908
+  },
+  "Paris 8e": {
+    "dept": "75",
+    "insee": "75108",
+    "label": "Paris 8e Arrondissement",
+    "lat": 48.873707,
+    "lon": 2.3116,
+    "query": "Paris 8e",
+    "reason": null,
+    "score": 0.8607890909090908
+  },
+  "Paris 9e": {
+    "dept": "75",
+    "insee": "75109",
+    "label": "Paris 9e Arrondissement",
+    "lat": 48.877008,
+    "lon": 2.337887,
+    "query": "Paris 9e",
+    "reason": null,
+    "score": 0.8629863636363636
+  },
+  "Persan": {
+    "dept": "95",
+    "insee": "95487",
+    "label": "Persan",
+    "lat": 49.151056,
+    "lon": 2.273863,
+    "query": "Persan",
+    "reason": null,
+    "score": 0.9476081818181818
+  },
+  "Perthes": {
+    "dept": "77",
+    "insee": "77359",
+    "label": "Perthes",
+    "lat": 48.483896,
+    "lon": 2.533875,
+    "query": "Perthes",
+    "reason": null,
+    "score": 0.9388163636363634
+  },
+  "Pierrelaye": {
+    "dept": "95",
+    "insee": "95488",
+    "label": "Pierrelaye",
+    "lat": 49.016669,
+    "lon": 2.162316,
+    "query": "Pierrelaye",
+    "reason": null,
+    "score": 0.9460227272727271
+  },
+  "Plaisir": {
+    "dept": "78",
+    "insee": "78490",
+    "label": "Plaisir",
+    "lat": 48.812226,
+    "lon": 1.946353,
+    "query": "Plaisir",
+    "reason": null,
+    "score": 0.9512227272727273
+  },
+  "Poissy": {
+    "dept": "78",
+    "insee": "78498",
+    "label": "Poissy",
+    "lat": 48.930299,
+    "lon": 2.033457,
+    "query": "Poissy",
+    "reason": null,
+    "score": 0.9523745454545454
+  },
+  "Poitiers": {
+    "dept": null,
+    "insee": null,
+    "label": "Poitiers",
+    "lat": null,
+    "lon": null,
+    "query": "Poitiers",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Pontault-Combault": {
+    "dept": "77",
+    "insee": "77373",
+    "label": "Pontault-Combault",
+    "lat": 48.793811,
+    "lon": 2.609096,
+    "query": "Pontault-Combault",
+    "reason": null,
+    "score": 0.95216
+  },
+  "Pontoise": {
+    "dept": "95",
+    "insee": "95500",
+    "label": "Pontoise",
+    "lat": 49.047592,
+    "lon": 2.099968,
+    "query": "Pontoise",
+    "reason": null,
+    "score": 0.9512454545454545
+  },
+  "Puiseux-Pontoise": {
+    "dept": "95",
+    "insee": "95510",
+    "label": "Puiseux-Pontoise",
+    "lat": 49.056913,
+    "lon": 2.016883,
+    "query": "Puiseux-Pontoise",
+    "reason": null,
+    "score": 0.9332190909090907
+  },
+  "Puteaux": {
+    "dept": "92",
+    "insee": "92062",
+    "label": "Puteaux",
+    "lat": 48.884156,
+    "lon": 2.237199,
+    "query": "Puteaux",
+    "reason": null,
+    "score": 0.9526972727272728
+  },
+  "Périgny": {
+    "dept": "94",
+    "insee": "94056",
+    "label": "Périgny",
+    "lat": 48.694732,
+    "lon": 2.5564,
+    "query": "Périgny",
+    "reason": null,
+    "score": 0.9219810749631632
+  },
+  "Rambouillet": {
+    "dept": "78",
+    "insee": "78517",
+    "label": "Rambouillet",
+    "lat": 48.641966,
+    "lon": 1.844673,
+    "query": "Rambouillet",
+    "reason": null,
+    "score": 0.9505981818181817
+  },
+  "Rennes": {
+    "dept": null,
+    "insee": null,
+    "label": "Rennes",
+    "lat": null,
+    "lon": null,
+    "query": "Rennes",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Ris-Orangis": {
+    "dept": "91",
+    "insee": "91521",
+    "label": "Ris-Orangis",
+    "lat": 48.64556,
+    "lon": 2.416042,
+    "query": "Ris-Orangis",
+    "reason": null,
+    "score": 0.9511336363636362
+  },
+  "Roissy-en-France": {
+    "dept": "95",
+    "insee": "95527",
+    "label": "Roissy-en-France",
+    "lat": 48.998904,
+    "lon": 2.511155,
+    "query": "Roissy-en-France",
+    "reason": null,
+    "score": 0.9399718181818181
+  },
+  "Rosny-sous-Bois": {
+    "dept": "93",
+    "insee": "93064",
+    "label": "Rosny-sous-Bois",
+    "lat": 48.873864,
+    "lon": 2.487396,
+    "query": "Rosny-sous-Bois",
+    "reason": null,
+    "score": 0.9530145454545454
+  },
+  "Rueil-Malmaison": {
+    "dept": "92",
+    "insee": "92063",
+    "label": "Rueil-Malmaison",
+    "lat": 48.874531,
+    "lon": 2.180455,
+    "query": "Rueil-Malmaison",
+    "reason": null,
+    "score": 0.9555754545454546
+  },
+  "Rungis": {
+    "dept": "94",
+    "insee": "94065",
+    "label": "Rungis",
+    "lat": 48.749989,
+    "lon": 2.351473,
+    "query": "Rungis",
+    "reason": null,
+    "score": 0.9433381818181816
+  },
+  "Réau": {
+    "dept": "77",
+    "insee": "77384",
+    "label": "Réau",
+    "lat": 48.607262,
+    "lon": 2.624308,
+    "query": "Réau",
+    "reason": null,
+    "score": 0.9389327272727273
+  },
+  "Saclay": {
+    "dept": "91",
+    "insee": "91534",
+    "label": "Saclay",
+    "lat": 48.747821,
+    "lon": 2.165494,
+    "query": "Saclay",
+    "reason": null,
+    "score": 0.9422718181818182
+  },
+  "Saint-Aubin": {
+    "dept": "91",
+    "insee": "91538",
+    "label": "Saint-Aubin",
+    "lat": 48.715641,
+    "lon": 2.137719,
+    "query": "Saint-Aubin",
+    "reason": null,
+    "score": 0.9108515780701132
+  },
+  "Saint-Brice": {
+    "dept": "95",
+    "insee": "95539",
+    "label": "Saint-Brice-sous-Forêt",
+    "lat": 49.001693,
+    "lon": 2.35117,
+    "query": "Saint-Brice",
+    "reason": null,
+    "score": 0.8661407308959385
+  },
+  "Saint-Brice-sous-Forêt": {
+    "dept": "95",
+    "insee": "95539",
+    "label": "Saint-Brice-sous-Forêt",
+    "lat": 49.001693,
+    "lon": 2.35117,
+    "query": "Saint-Brice-sous-Forêt",
+    "reason": null,
+    "score": 0.9478254545454544
+  },
+  "Saint-Cloud": {
+    "dept": "92",
+    "insee": "92064",
+    "label": "Saint-Cloud",
+    "lat": 48.850588,
+    "lon": 2.211247,
+    "query": "Saint-Cloud",
+    "reason": null,
+    "score": 0.9509345454545454
+  },
+  "Saint-Denis": {
+    "dept": "93",
+    "insee": "93066",
+    "label": "Saint-Denis",
+    "lat": 48.937801,
+    "lon": 2.361501,
+    "query": "Saint-Denis",
+    "reason": null,
+    "score": 0.9610217726826528
+  },
+  "Saint-Fargeau-Ponthierry": {
+    "dept": "77",
+    "insee": "77407",
+    "label": "Saint-Fargeau-Ponthierry",
+    "lat": 48.545996,
+    "lon": 2.528605,
+    "query": "Saint-Fargeau-Ponthierry",
+    "reason": null,
+    "score": 0.9480209090909091
+  },
+  "Saint-Germain-en-Laye": {
+    "dept": "78",
+    "insee": "78551",
+    "label": "Saint-Germain-en-Laye",
+    "lat": 48.923869,
+    "lon": 2.111227,
+    "query": "Saint-Germain-en-Laye",
+    "reason": null,
+    "score": 0.9528927272727271
+  },
+  "Saint-Germain-lès-Arpajon": {
+    "dept": "91",
+    "insee": "91552",
+    "label": "Saint-Germain-lès-Arpajon",
+    "lat": 48.601694,
+    "lon": 2.267002,
+    "query": "Saint-Germain-lès-Arpajon",
+    "reason": null,
+    "score": 0.9466472727272727
+  },
+  "Saint-Leu-la-Forêt": {
+    "dept": "95",
+    "insee": "95563",
+    "label": "Saint-Leu-la-Forêt",
+    "lat": 49.013301,
+    "lon": 2.242938,
+    "query": "Saint-Leu-la-Forêt",
+    "reason": null,
+    "score": 0.9481390909090909
+  },
+  "Saint-Léger-en-Yvelines": {
+    "dept": "78",
+    "insee": "78562",
+    "label": "Saint-Léger-en-Yvelines",
+    "lat": 48.717879,
+    "lon": 1.758635,
+    "query": "Saint-Léger-en-Yvelines",
+    "reason": null,
+    "score": 0.9372499999999999
+  },
+  "Saint-Mandé": {
+    "dept": "94",
+    "insee": "94067",
+    "label": "Saint-Mandé",
+    "lat": 48.841526,
+    "lon": 2.419441,
+    "query": "Saint-Mandé",
+    "reason": null,
+    "score": 0.949350909090909
+  },
+  "Saint-Maur-des-Fossés": {
+    "dept": "94",
+    "insee": "94068",
+    "label": "Saint-Maur-des-Fossés",
+    "lat": 48.799943,
+    "lon": 2.491801,
+    "query": "Saint-Maur-des-Fossés",
+    "reason": null,
+    "score": 0.9552154545454545
+  },
+  "Saint-Maurice": {
+    "dept": "94",
+    "insee": "94069",
+    "label": "Saint-Maurice",
+    "lat": 48.817936,
+    "lon": 2.44166,
+    "query": "Saint-Maurice",
+    "reason": null,
+    "score": 0.9476545454545453
+  },
+  "Saint-Michel-sur-Orge": {
+    "dept": "91",
+    "insee": "91570",
+    "label": "Saint-Michel-sur-Orge",
+    "lat": 48.633167,
+    "lon": 2.312718,
+    "query": "Saint-Michel-sur-Orge",
+    "reason": null,
+    "score": 0.9495
+  },
+  "Saint-Ouen": {
+    "dept": "93",
+    "insee": "93070",
+    "label": "Saint-Ouen-sur-Seine",
+    "lat": 48.911696,
+    "lon": 2.333374,
+    "query": "Saint-Ouen",
+    "reason": null,
+    "score": 0.872436931361022
+  },
+  "Saint-Ouen-l'Aumône": {
+    "dept": "95",
+    "insee": "95572",
+    "label": "Saint-Ouen-l'Aumône",
+    "lat": 49.047982,
+    "lon": 2.124065,
+    "query": "Saint-Ouen-l'Aumône",
+    "reason": null,
+    "score": 0.9502318181818181
+  },
+  "Saint-Ouen-sur-Seine": {
+    "dept": "93",
+    "insee": "93070",
+    "label": "Saint-Ouen-sur-Seine",
+    "lat": 48.911696,
+    "lon": 2.333374,
+    "query": "Saint-Ouen-sur-Seine",
+    "reason": null,
+    "score": 0.9535954545454546
+  },
+  "Saint-Pierre-du-Perray": {
+    "dept": "91",
+    "insee": "91573",
+    "label": "Saint-Pierre-du-Perray",
+    "lat": 48.611278,
+    "lon": 2.505367,
+    "query": "Saint-Pierre-du-Perray",
+    "reason": null,
+    "score": 0.9467899999999999
+  },
+  "Saint-Quentin-en-Yvelines": {
+    "dept": null,
+    "insee": null,
+    "label": "Saint-Quentin",
+    "lat": null,
+    "lon": null,
+    "query": "Saint-Quentin-en-Yvelines",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Saint-Thibault-des-Vignes": {
+    "dept": "77",
+    "insee": "77438",
+    "label": "Saint-Thibault-des-Vignes",
+    "lat": 48.861725,
+    "lon": 2.67667,
+    "query": "Saint-Thibault-des-Vignes",
+    "reason": null,
+    "score": 0.9442318181818182
+  },
+  "Sceaux": {
+    "dept": "92",
+    "insee": "92071",
+    "label": "Sceaux",
+    "lat": 48.777233,
+    "lon": 2.296148,
+    "query": "Sceaux",
+    "reason": null,
+    "score": 0.9493099999999999
+  },
+  "Serris": {
+    "dept": "77",
+    "insee": "77449",
+    "label": "Serris",
+    "lat": 48.846958,
+    "lon": 2.784518,
+    "query": "Serris",
+    "reason": null,
+    "score": 0.9461090909090909
+  },
+  "Soignolles-en-Brie": {
+    "dept": "77",
+    "insee": "77455",
+    "label": "Soignolles-en-Brie",
+    "lat": 48.652253,
+    "lon": 2.698114,
+    "query": "Soignolles-en-Brie",
+    "reason": null,
+    "score": 0.938700909090909
+  },
+  "Stains": {
+    "dept": "93",
+    "insee": "93072",
+    "label": "Stains",
+    "lat": 48.958217,
+    "lon": 2.382433,
+    "query": "Stains",
+    "reason": null,
+    "score": 0.9524190909090908
+  },
+  "Strasbourg": {
+    "dept": null,
+    "insee": null,
+    "label": "Strasbourg",
+    "lat": null,
+    "lon": null,
+    "query": "Strasbourg",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Sucy-en-Brie": {
+    "dept": "94",
+    "insee": "94071",
+    "label": "Sucy-en-Brie",
+    "lat": 48.77067,
+    "lon": 2.528396,
+    "query": "Sucy-en-Brie",
+    "reason": null,
+    "score": 0.9506045454545454
+  },
+  "Suresnes": {
+    "dept": "92",
+    "insee": "92073",
+    "label": "Suresnes",
+    "lat": 48.870985,
+    "lon": 2.218087,
+    "query": "Suresnes",
+    "reason": null,
+    "score": 0.9531827272727271
+  },
+  "Survilliers": {
+    "dept": "95",
+    "insee": "95604",
+    "label": "Survilliers",
+    "lat": 49.098019,
+    "lon": 2.539528,
+    "query": "Survilliers",
+    "reason": null,
+    "score": 0.9419027272727272
+  },
+  "Sèvres": {
+    "dept": "92",
+    "insee": "92072",
+    "label": "Sèvres",
+    "lat": 48.819588,
+    "lon": 2.212003,
+    "query": "Sèvres",
+    "reason": null,
+    "score": 0.9496090909090908
+  },
+  "Thiais": {
+    "dept": "94",
+    "insee": "94073",
+    "label": "Thiais",
+    "lat": 48.760465,
+    "lon": 2.386991,
+    "query": "Thiais",
+    "reason": null,
+    "score": 0.9513781818181818
+  },
+  "Thiverval-Grignon": {
+    "dept": "78",
+    "insee": "78615",
+    "label": "Thiverval-Grignon",
+    "lat": 48.841753,
+    "lon": 1.932293,
+    "query": "Thiverval-Grignon",
+    "reason": null,
+    "score": 0.9356127272727273
+  },
+  "Torcy": {
+    "dept": "77",
+    "insee": "77468",
+    "label": "Torcy",
+    "lat": 48.846278,
+    "lon": 2.644456,
+    "query": "Torcy",
+    "reason": null,
+    "score": 0.9497109090909089
+  },
+  "Toulouse": {
+    "dept": null,
+    "insee": null,
+    "label": "Toulouse",
+    "lat": null,
+    "lon": null,
+    "query": "Toulouse",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Tournan-en-Brie": {
+    "dept": "77",
+    "insee": "77470",
+    "label": "Tournan-en-Brie",
+    "lat": 48.740711,
+    "lon": 2.772869,
+    "query": "Tournan-en-Brie",
+    "reason": null,
+    "score": 0.9451027272727271
+  },
+  "Trappes": {
+    "dept": "78",
+    "insee": "78621",
+    "label": "Trappes",
+    "lat": 48.778249,
+    "lon": 1.993009,
+    "query": "Trappes",
+    "reason": null,
+    "score": 0.9516163636363636
+  },
+  "Tremblay-en-France": {
+    "dept": "93",
+    "insee": "93073",
+    "label": "Tremblay-en-France",
+    "lat": 48.97725,
+    "lon": 2.55497,
+    "query": "Tremblay-en-France",
+    "reason": null,
+    "score": 0.9520727272727272
+  },
+  "Valenton": {
+    "dept": "94",
+    "insee": "94074",
+    "label": "Valenton",
+    "lat": 48.749321,
+    "lon": 2.459159,
+    "query": "Valenton",
+    "reason": null,
+    "score": 0.9476227272727271
+  },
+  "Vanves": {
+    "dept": "92",
+    "insee": "92075",
+    "label": "Vanves",
+    "lat": 48.820966,
+    "lon": 2.286369,
+    "query": "Vanves",
+    "reason": null,
+    "score": 0.9507427272727272
+  },
+  "Vaujours": {
+    "dept": "93",
+    "insee": "93074",
+    "label": "Vaujours",
+    "lat": 48.934081,
+    "lon": 2.578333,
+    "query": "Vaujours",
+    "reason": null,
+    "score": 0.9449536363636364
+  },
+  "Vaux-le-Pénil": {
+    "dept": "77",
+    "insee": "77487",
+    "label": "Vaux-le-Pénil",
+    "lat": 48.528366,
+    "lon": 2.684421,
+    "query": "Vaux-le-Pénil",
+    "reason": null,
+    "score": 0.9465881818181817
+  },
+  "Vernon": {
+    "dept": null,
+    "insee": null,
+    "label": "Vernon",
+    "lat": null,
+    "lon": null,
+    "query": "Vernon",
+    "reason": "hors_idf",
+    "score": null
+  },
+  "Versailles": {
+    "dept": "78",
+    "insee": "78646",
+    "label": "Versailles",
+    "lat": 48.802928,
+    "lon": 2.121128,
+    "query": "Versailles",
+    "reason": null,
+    "score": 0.9556418181818181
+  },
+  "Vert-le-Grand": {
+    "dept": "91",
+    "insee": "91648",
+    "label": "Vert-le-Grand",
+    "lat": 48.579675,
+    "lon": 2.361627,
+    "query": "Vert-le-Grand",
+    "reason": null,
+    "score": 0.9395636363636363
+  },
+  "Villaroche": {
+    "dept": null,
+    "insee": null,
+    "label": null,
+    "lat": null,
+    "lon": null,
+    "query": "Villaroche",
+    "reason": "introuvable",
+    "score": null
+  },
+  "Villebon-sur-Yvette": {
+    "dept": "91",
+    "insee": "91661",
+    "label": "Villebon-sur-Yvette",
+    "lat": 48.697891,
+    "lon": 2.235425,
+    "query": "Villebon-sur-Yvette",
+    "reason": null,
+    "score": 0.9460945454545454
+  },
+  "Villejuif": {
+    "dept": "94",
+    "insee": "94076",
+    "label": "Villejuif",
+    "lat": 48.793468,
+    "lon": 2.360996,
+    "query": "Villejuif",
+    "reason": null,
+    "score": 0.9541209090909091
+  },
+  "Villeneuve-Saint-Georges": {
+    "dept": "94",
+    "insee": "94078",
+    "label": "Villeneuve-Saint-Georges",
+    "lat": 48.738782,
+    "lon": 2.449705,
+    "query": "Villeneuve-Saint-Georges",
+    "reason": null,
+    "score": 0.9518127272727271
+  },
+  "Villeneuve-la-Garenne": {
+    "dept": "92",
+    "insee": "92078",
+    "label": "Villeneuve-la-Garenne",
+    "lat": 48.935658,
+    "lon": 2.324647,
+    "query": "Villeneuve-la-Garenne",
+    "reason": null,
+    "score": 0.95031
+  },
+  "Villeneuve-le-Roi": {
+    "dept": "94",
+    "insee": "94077",
+    "label": "Villeneuve-le-Roi",
+    "lat": 48.734803,
+    "lon": 2.420109,
+    "query": "Villeneuve-le-Roi",
+    "reason": null,
+    "score": 0.9493354545454543
+  },
+  "Villeneuve-sous-Dammartin": {
+    "dept": "77",
+    "insee": "77511",
+    "label": "Villeneuve-sous-Dammartin",
+    "lat": 49.032275,
+    "lon": 2.638731,
+    "query": "Villeneuve-sous-Dammartin",
+    "reason": null,
+    "score": 0.9331590909090909
+  },
+  "Villeparisis": {
+    "dept": "77",
+    "insee": "77514",
+    "label": "Villeparisis",
+    "lat": 48.943536,
+    "lon": 2.614745,
+    "query": "Villeparisis",
+    "reason": null,
+    "score": 0.9504681818181817
+  },
+  "Villepinte": {
+    "dept": "93",
+    "insee": "93078",
+    "label": "Villepinte",
+    "lat": 48.956508,
+    "lon": 2.532434,
+    "query": "Villepinte",
+    "reason": null,
+    "score": 0.9524281818181818
+  },
+  "Villepreux": {
+    "dept": "78",
+    "insee": "78674",
+    "label": "Villepreux",
+    "lat": 48.831477,
+    "lon": 2.008583,
+    "query": "Villepreux",
+    "reason": null,
+    "score": 0.9467663636363637
+  },
+  "Villetaneuse": {
+    "dept": "93",
+    "insee": "93079",
+    "label": "Villetaneuse",
+    "lat": 48.957593,
+    "lon": 2.343775,
+    "query": "Villetaneuse",
+    "reason": null,
+    "score": 0.9469890909090908
+  },
+  "Villevaudé": {
+    "dept": "77",
+    "insee": "77517",
+    "label": "Villevaudé",
+    "lat": 48.9101,
+    "lon": 2.663977,
+    "query": "Villevaudé",
+    "reason": null,
+    "score": 0.9389436363636362
+  },
+  "Villiers-sur-Marne": {
+    "dept": "94",
+    "insee": "94079",
+    "label": "Villiers-sur-Marne",
+    "lat": 48.827839,
+    "lon": 2.5492,
+    "query": "Villiers-sur-Marne",
+    "reason": null,
+    "score": 0.9514118181818182
+  },
+  "Vincennes": {
+    "dept": "94",
+    "insee": "94080",
+    "label": "Vincennes",
+    "lat": 48.847279,
+    "lon": 2.437785,
+    "query": "Vincennes",
+    "reason": null,
+    "score": 0.953110909090909
+  },
+  "Viroflay": {
+    "dept": "78",
+    "insee": "78686",
+    "label": "Viroflay",
+    "lat": 48.803693,
+    "lon": 2.172552,
+    "query": "Viroflay",
+    "reason": null,
+    "score": 0.9484381818181817
+  },
+  "Viry-Châtillon": {
+    "dept": "91",
+    "insee": "91687",
+    "label": "Viry-Châtillon",
+    "lat": 48.666246,
+    "lon": 2.374662,
+    "query": "Viry-Châtillon",
+    "reason": null,
+    "score": 0.951081818181818
+  },
+  "Vitry-sur-Seine": {
+    "dept": "94",
+    "insee": "94081",
+    "label": "Vitry-sur-Seine",
+    "lat": 48.789495,
+    "lon": 2.39571,
+    "query": "Vitry-sur-Seine",
+    "reason": null,
+    "score": 0.9561454545454545
+  },
+  "Voisins-le-Bretonneux": {
+    "dept": "78",
+    "insee": "78688",
+    "label": "Voisins-le-Bretonneux",
+    "lat": 48.75992,
+    "lon": 2.048246,
+    "query": "Voisins-le-Bretonneux",
+    "reason": null,
+    "score": 0.9462390909090909
+  },
+  "Vélizy-Villacoublay": {
+    "dept": "78",
+    "insee": "78640",
+    "label": "Vélizy-Villacoublay",
+    "lat": 48.785916,
+    "lon": 2.190427,
+    "query": "Vélizy-Villacoublay",
+    "reason": null,
+    "score": 0.9497509090909091
+  },
+  "Vémars": {
+    "dept": "95",
+    "insee": "95641",
+    "label": "Vémars",
+    "lat": 49.069065,
+    "lon": 2.570294,
+    "query": "Vémars",
+    "reason": null,
+    "score": 0.9406781818181816
+  },
+  "Wissous": {
+    "dept": "91",
+    "insee": "91689",
+    "label": "Wissous",
+    "lat": 48.738581,
+    "lon": 2.329735,
+    "query": "Wissous",
+    "reason": null,
+    "score": 0.9444399999999998
+  },
+  "Écouen": {
+    "dept": "95",
+    "insee": "95205",
+    "label": "Écouen",
+    "lat": 49.024446,
+    "lon": 2.374568,
+    "query": "Écouen",
+    "reason": null,
+    "score": 0.9444727272727272
+  },
+  "Égly": {
+    "dept": "91",
+    "insee": "91207",
+    "label": "Égly",
+    "lat": 48.579992,
+    "lon": 2.219785,
+    "query": "Égly",
+    "reason": null,
+    "score": 0.9444499999999998
+  },
+  "Élancourt": {
+    "dept": "78",
+    "insee": "78208",
+    "label": "Élancourt",
+    "lat": 48.778611,
+    "lon": 1.959849,
+    "query": "Élancourt",
+    "reason": null,
+    "score": 0.9503690909090908
+  },
+  "Émerainville": {
+    "dept": "77",
+    "insee": "77169",
+    "label": "Émerainville",
+    "lat": 48.817648,
+    "lon": 2.611569,
+    "query": "Émerainville",
+    "reason": null,
+    "score": 0.94477
+  },
+  "Épiais-lès-Louvres": {
+    "dept": "95",
+    "insee": "95212",
+    "label": "Épiais-lès-Louvres",
+    "lat": 49.031592,
+    "lon": 2.556287,
+    "query": "Épiais-lès-Louvres",
+    "reason": null,
+    "score": 0.9271372727272728
+  },
+  "Épinay-sur-Orge": {
+    "dept": "91",
+    "insee": "91216",
+    "label": "Épinay-sur-Orge",
+    "lat": 48.67197,
+    "lon": 2.320453,
+    "query": "Épinay-sur-Orge",
+    "reason": null,
+    "score": 0.9462809090909091
+  },
+  "Épinay-sur-Seine": {
+    "dept": "93",
+    "insee": "93031",
+    "label": "Épinay-sur-Seine",
+    "lat": 48.955218,
+    "lon": 2.317123,
+    "query": "Épinay-sur-Seine",
+    "reason": null,
+    "score": 0.9535290909090909
+  },
+  "Épône": {
+    "dept": "78",
+    "insee": "78217",
+    "label": "Épône",
+    "lat": 48.951013,
+    "lon": 1.812602,
+    "query": "Épône",
+    "reason": null,
+    "score": 0.9443627272727272
+  },
+  "Éragny": {
+    "dept": "95",
+    "insee": "95218",
+    "label": "Éragny-sur-Oise",
+    "lat": 49.021616,
+    "lon": 2.098028,
+    "query": "Éragny",
+    "reason": null,
+    "score": 0.8578345454545454
+  },
+  "Étampes": {
+    "dept": "91",
+    "insee": "91223",
+    "label": "Étampes",
+    "lat": 48.427733,
+    "lon": 2.14952,
+    "query": "Étampes",
+    "reason": null,
+    "score": 0.9504536363636362
+  },
+  "Évry": {
+    "dept": "91",
+    "insee": "91228",
+    "label": "Évry-Courcouronnes",
+    "lat": 48.62729,
+    "lon": 2.432749,
+    "query": "Évry",
+    "reason": null,
+    "score": 0.8438037240066792
+  }
+}

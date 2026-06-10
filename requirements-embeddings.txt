@@ -1,0 +1,3 @@
+# Couche dense OPTIONNELLE du RAG hybride (lourd : torch CPU ~200 Mo + modèle ~470 Mo).
+# Sans elle, le RAG fonctionne en BM25 seul (dégradation propre, documentée).
+sentence-transformers>=3.0
